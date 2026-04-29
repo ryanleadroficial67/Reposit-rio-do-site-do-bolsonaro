@@ -1,0 +1,80 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
+               "Helvetica Neue", Arial, sans-serif;
+  background-color: #000;
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+/* Barra superior */
+.topo {
+  width: 100%;
+  background-color: #000;
+  text-align: center;
+  padding: 14px 0;
+  font-size: 28px;
+  font-weight: 700;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
+               "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0;
+}
+
+.xvermelho {
+  color: #ff0000;
+}
+
+.resto {
+  color: white;
+}
+
+/* Card */
+.card {
+  width: 200px;
+  background-color: #111;
+  padding: 15px;
+  margin: 50px auto;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+  overflow: hidden;
+}
+
+.imagem {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.nome {
+  color: red;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.descricao {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.vaga {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.botao {
+  background-color: red;
+  color: white;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: inline-block;
+  font-weight: 700;
+}
+
+.botao:hover {
+  background-color: darkred;
+}
